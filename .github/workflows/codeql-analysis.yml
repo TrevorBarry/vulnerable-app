@@ -73,8 +73,8 @@ jobs:
 
           # ── Go ───────────────────────────────────────────────────────────
           # No build step required
-          - language: go
-            build-mode: none
+          #- language: go
+          #  build-mode: none
 
           # ── Java / Kotlin ────────────────────────────────────────────────
           # Requires a build step
@@ -181,4 +181,4 @@ jobs:
           upload: true
 
           # Output directory for SARIF files (if you need them locally too)
-          # output: ./sarif-results
+          output: ./sarif-results
